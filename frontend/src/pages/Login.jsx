@@ -50,7 +50,7 @@ export default function Login() {
         <div style={{ textAlign: "center", marginBottom: 32 }}>
           <div style={{ fontSize: "2.5rem" }}>🏫</div>
           <h1 style={{ fontSize: "1.5rem", fontWeight: 700, color: "#1e1b4b" }}>
-            Academy System
+            Nation Builders Institute of Learning
           </h1>
           <p style={{ color: "#888", fontSize: "0.9rem", marginTop: 4 }}>
             Sign in to your account
